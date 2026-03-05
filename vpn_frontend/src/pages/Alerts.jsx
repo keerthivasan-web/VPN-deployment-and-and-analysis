@@ -8,7 +8,7 @@ const Alerts = () => {
         const fetchAlerts = async () => {
             try {
                 const token = localStorage.getItem('access_token');
-                const response = await fetch('http://localhost:8000/alerts', {
+                const response = await fetch(`${import.meta.env.VITE_API_URL}/alerts`, {
                     headers: {
                         'Authorization': `Bearer ${token}`,
                         'Content-Type': 'application/json'

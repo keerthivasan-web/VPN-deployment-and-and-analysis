@@ -7,7 +7,7 @@ const Connections = () => {
 
     useEffect(() => {
         const token = localStorage.getItem('access_token');
-        fetch('http://localhost:8000/connections', {
+        fetch(`${import.meta.env.VITE_API_URL}/connections`, {
             headers: {
                 'Authorization': `Bearer ${token}`
             }
